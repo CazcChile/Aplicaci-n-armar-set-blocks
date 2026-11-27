@@ -1,0 +1,10 @@
+{
+  "name": "Block Builder",
+  "short_name": "Blocks",
+  "description": "Guía interactiva para armar sets de bloques.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#f04b31",
+  "icons": []
+}
